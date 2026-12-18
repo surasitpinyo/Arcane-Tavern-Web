@@ -1,0 +1,28 @@
+Project Arcane TCG — White Legendary audio
+
+summon-dec11-white-044.mp3 — Sacred Cathedral Glass Dome. Nonverbal.
+"Bell dings/chimes" by PWL, CC0, https://opengameart.org/content/bell-dingschimes
+"100 CC0 SFX" (glass_04) by rubberduck, CC0, https://opengameart.org/node/85570
+"Fantasy Choir 3" by cesisco, CC0, https://opengameart.org/content/fantasy-choir-3-orchestral-pieces
+
+final-dec11-white-044.mp3 — Sacred Cathedral Glass Dome, shatter Final Trigger. Nonverbal.
+"100 CC0 SFX" (glass_04, glass_05, gong_02) by rubberduck, CC0, https://opengameart.org/node/85570
+
+summon-dec11-white-051.mp3 — Aurelia. Thai speech via Creative Claw / ElevenLabs v4, stock voice 8NwLQzLG93MiNxGxKyvC: จงยืนขึ้น แสงยังไม่ดับ
+
+cast-dec11-white-052.mp3 — Warning from the Archangels of Eden. Nonverbal.
+"100 CC0 SFX" (paper_04, paper_01, gong_02) by rubberduck, CC0 (as above).
+"Bell dings/chimes" by PWL, CC0 (as above).
+"Fantasy Choir 3" by cesisco, CC0 (as above).
+
+summon-dec11-white-053.mp3 — Remiel. Thai speech via Creative Claw / ElevenLabs v4, stock voice xYmBpJREC3WfqEFpbPvO: ข้าคือแสงแรก แห่งอีเดน
+
+cast-dec11-white-054.mp3 — Treaty of the Seven Bells. Nonverbal.
+"100 CC0 SFX" (bell_03, gong_01) by rubberduck, CC0 (as above).
+"Bell dings/chimes" by PWL, CC0 (as above).
+"Fantasy Choir 3" by cesisco, CC0 (as above).
+
+summon-dec11-white-055.mp3 — Arel. Thai speech via Creative Claw / ElevenLabs v4, stock voice wwlSjZ6z5ZVMXPlwGV6Q: อยู่หลังโล่ข้า ข้าจะรับเอง
+
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+New mixes excerpt, pitch-shift, pan and echo licensed source sounds. No generic speech is used for spells or props. The three current spoken cues use the new plugin takes listed above.
